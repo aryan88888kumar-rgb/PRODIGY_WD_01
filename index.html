@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Landing Page</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    scroll-behavior:smooth;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#333;
+    padding:15px 0;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+section{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+#home{
+    background:#4CAF50;
+    color:white;
+}
+
+#about{
+    background:#2196F3;
+    color:white;
+}
+
+#services{
+    background:#ff9800;
+    color:white;
+}
+
+#contact{
+    background:#9c27b0;
+    color:white;
+}
+
+h1{
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav id="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h1>Welcome to My Landing Page</h1>
+    <p>This is a responsive landing page.</p>
+</section>
+
+<section id="about">
+    <h1>About Us</h1>
+    <p>We create modern websites.</p>
+</section>
+
+<section id="services">
+    <h1>Our Services</h1>
+    <p>Web Design and Development.</p>
+</section>
+
+<section id="contact">
+    <h1>Contact Us</h1>
+    <p>Email: example@gmail.com</p>
+</section>
+
+<script>
+window.addEventListener("scroll", function(){
+    let navbar = document.getElementById("navbar");
+
+    if(window.scrollY > 50){
+        navbar.style.background = "red";
+    }else{
+        navbar.style.background = "#333";
+    }
+});
+</script>
+
+</body>
+</html>
